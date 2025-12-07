@@ -1,0 +1,17 @@
+{
+    "name": "@local/app",
+    "version": "0.0.1",
+    "type": "module",
+    "main": "./dist/*.js",
+    "scripts": {
+      "build": "tsc"
+    },
+    "dependencies": {
+      "@azure/functions": "4.10.0",
+      "@local/hello-lib": "workspace:*"
+    },
+    "devDependencies": {
+      "typescript": "5.9.3",
+      "@types/node": "22.18.0"
+    }
+}
